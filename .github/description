@@ -1,0 +1,1 @@
+Arduino code for AJ-SR04M waterproof ultrasonic distance sensor (IP67). Includes adaptive median + low-pass filtering for stable 2–400 cm readings. Uses NewPing library.
